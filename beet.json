@@ -8,10 +8,10 @@
     ],
     "data_pack": {
         "load": ["src"],
-        "description": "🍖 §6§lStews Rebalanced v1.5§d -{ 1.21.11 }- §7by tjb3171",
+        "description": "🍖 §6§lStews Rebalanced v1.5§d -{ 26.1 }- §7by tjb3171",
         "pack_format": 94,
-        "min_format": [92, 0],
-        "max_format": [94, 1],
+        "min_format": [80, 0],
+        "max_format": [101, 1],
         "filter": {
             "block": [
                 {
@@ -31,10 +31,10 @@
     },
     "resource_pack": {
         "load": ["src_rp"],
-        "description": "🍖 §6§lStews Rebalanced §7Translation Pack v1.5§d -{ 1.21.11 }-",
+        "description": "🍖 §6§lStews Rebalanced §7Translation Pack v1.5§d -{ 26.1 }-",
         "pack_format": 75,
         "min_format": 55,
-        "max_format": 75,
+        "max_format": 84,
         "name": "stews_rebalanced_translation_rp"
     },
     "pipeline": ["mecha"],

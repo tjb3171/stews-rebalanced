@@ -20,7 +20,7 @@
     "Sweet and Stingy": "ラッキータンポポ",
     "Boil a melon slice, a dandelion and a bowl together": "熱いお湯が入っている大釜にメロンを入れて、ボウルをいれる",
     "Exotic Dish": "魚釣り",
-    "Mix cooked cod, cooked salmon, dried kelp, sweet berries and a bowl in a boiling cauldron": "熱いお湯が入っている大釜に焼き鱈と焼き鮭と乾燥した昆布とスイートベリーを入れて、ボウルをいれる",
+    "Mix cooked cod, cooked salmon, dried kelp, sweet berries, a carrot and a bowl in a boiling cauldron": "熱いお湯が入っている大釜に焼き鱈と焼き鮭と乾燥した昆布とスイートベリーとニンジンを入れて、ボウルをいれる",
     "Rapid Regen": "再生",
     "Put six beetroot and a bowl into a boiling cauldron": "熱いお湯が入っている大釜に六つビートルートを入れて、ボウルをいれる",
     "Temu Beacon": "安物ビーコン",
@@ -53,8 +53,7 @@
     "Stacks up to 8": "最大スタック数: 8",
     "Stacks up to 16": "最大スタック数: 16",
 
-    "Cures poison and wither, and puts": "毒と衰弱の効果を治す効能がある",
-    "you out if you're on fire": "火がついていたら、消火する",
+    "Cures poison and wither, and puts you out if you're on fire": "毒と衰弱の効果を治す効能があり、火がついていたら、消火する",
     "Takes 0.2 seconds to consume": "食べるのは0.2秒かかる",
     "Temporarily increases mining speed": "ブロックを破壊するのが早くなる",
 

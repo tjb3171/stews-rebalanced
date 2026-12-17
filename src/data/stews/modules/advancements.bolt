@@ -70,25 +70,23 @@ advancement stews:place_cauldron {
         "icon": {
             "id": "minecraft:campfire"
         },
-        "title": {"translate":"Cooking with Coal"},
-        "description": {"translate":"Craft a cauldron with stone slabs and place it on top of a heat source"}
+        "title": { "translate": "Cooking with Coal" },
+        "description": { "translate": "Craft a cauldron with stone slabs and place it on top of a heat source" }
     },
     "parent": "stews:root",
     "criteria": {
         "place_on_heat": {
             "trigger": "minecraft:placed_block",
             "conditions": {
-                "location": [
-                    {
-                        "condition": "minecraft:location_check",
-                        "offsetY": -1,
-                        "predicate": {
-                            "block": {
-                                "blocks": "#stews:heat_source"
-                            }
+                "location": {
+                    "type": "minecraft:location_check",
+                    "offsetY": -1,
+                    "predicate": {
+                        "block": {
+                            "blocks": "#stews:heat_source"
                         }
                     }
-                ]
+                }
             }
         }
     }
@@ -333,7 +331,7 @@ advancement stews:seafood {
             "id": "minecraft:salmon"
         },
         "title": {"translate":"Exotic Dish"},
-        "description": {"translate":"Mix cooked cod, cooked salmon, dried kelp, sweet berries and a bowl in a boiling cauldron"}
+        "description": {"translate":"Mix cooked cod, cooked salmon, dried kelp, sweet berries, a carrot and a bowl in a boiling cauldron"}
     },
     "parent": "stews:nether_stew",
     "criteria": {

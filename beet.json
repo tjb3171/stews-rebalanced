@@ -2,16 +2,16 @@
     "name": "Stews Rebalanced - by tjb3171",
     "description": "A datapack that adds a cooking system to rebalance hunger mechanics",
     "author": "tjb3171",
-    "version": "1.5.2",
+    "version": "1.5.3",
     "require": [
         "bolt"
     ],
     "data_pack": {
         "load": ["src"],
-        "description": "🍖 §6§lStews Rebalanced v1.5.2§d -{ 26.2 }- §7by tjb3171",
-        "pack_format": 107,
-        "min_format": 107,
-        "max_format": [107, 1],
+        "description": "🍖 §6§lStews Rebalanced v1.5.3§d -{ 26.4 }- §7by tjb3171",
+        "pack_format": 129,
+        "min_format": 121,
+        "max_format": [129, 1],
         "filter": {
             "block": [
                 {
@@ -25,15 +25,19 @@
                 {
                     "namespace": "minecraft",
                     "path": "recipe/rabbit_stew_from_"
+                },
+                {
+                    "namespace": "minecraft",
+                    "path": "advancements/husbandry/balanced_diet"
                 }
             ]
         }
     },
     "resource_pack": {
         "load": ["src_rp"],
-        "description": "🍖 §6§lStews Rebalanced §7Translation Pack v1.5.2§d -{ 1.21.5 ~ 26.2 }-",
+        "description": "🍖 §6§lStews Rebalanced §7Translation Pack v1.5.3§d -{ 26.4 }-",
         "min_format": 55,
-        "max_format": 88,
+        "max_format": 97,
         "name": "stews_rebalanced_translation_rp"
     },
     "pipeline": ["mecha"],

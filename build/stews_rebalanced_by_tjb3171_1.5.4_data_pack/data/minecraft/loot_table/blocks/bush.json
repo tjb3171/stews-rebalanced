@@ -1,0 +1,39 @@
+{
+    "type": "minecraft:block",
+    "pools": [
+        {
+            "entries": [{
+                "type": "minecraft:alternatives",
+                "children": [
+                    {
+                        "type": "minecraft:item",
+                        "condition": "minecraft:tool/can_shear",
+                        "modifier": {
+                            "type": "minecraft:set_count",
+                            "count": 2
+                        },
+                        "name": "minecraft:bush"
+                    },
+                    {
+                        "type": "minecraft:item",
+                        "condition": {
+                            "type": "minecraft:all_of",
+                            "terms": [
+                                {
+                                    "type": "minecraft:survives_explosion"
+                                },
+                                {
+                                    "type": "minecraft:random_chance",
+                                    "chance": 0.2
+                                }
+                            ]
+                        },
+                        "name": "minecraft:carrot"
+                    }
+                ]
+            }],
+            "rolls": 1
+        }
+    ],
+    "random_sequence": "minecraft:blocks/bush"
+  }

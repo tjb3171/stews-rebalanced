@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:inverted",
+  "term": {
+    "type": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+      "minecraft:location": {
+        "block": {
+          "blocks": "minecraft:water_cauldron"
+        }
+      }
+    }
+  }
+}

@@ -2,13 +2,13 @@
     "name": "Stews Rebalanced - by tjb3171",
     "description": "A datapack that adds a cooking system to rebalance hunger mechanics",
     "author": "tjb3171",
-    "version": "1.5.3",
+    "version": "1.5.4",
     "require": [
         "bolt"
     ],
     "data_pack": {
         "load": ["src"],
-        "description": "🍖 §6§lStews Rebalanced v1.5.3§d -{ 26.4 }- §7by tjb3171",
+        "description": "🍖 §6§lStews Rebalanced v1.5.4§d -{ 26.4 }- §7by tjb3171",
         "pack_format": 129,
         "min_format": 121,
         "max_format": [129, 1],
